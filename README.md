@@ -1,17 +1,57 @@
-# solefresh
+# SoleFresh
 
-A new Flutter project.
+Aplikasi mobile untuk layanan cuci sepatu, dibangun dengan Flutter.
 
-## Getting Started
+## Struktur Project
 
-This project is a starting point for a Flutter application.
+```
+lib/
+├── main.dart                  # Entry point aplikasi
+├── constants/
+│   ├── app_colors.dart        # Definisi warna aplikasi
+│   └── app_theme.dart         # Konfigurasi tema Material
+├── screens/
+│   └── login_screen.dart      # Halaman login
+└── widgets/
+    └── app_text_field.dart    # Reusable text field component
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Fitur
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Login dengan validasi email & password
+- UI modern dengan Material Design 3
+- Reusable widget components
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Prasyarat
+
+- Flutter SDK ^3.12.1
+- Dart SDK (bundled with Flutter)
+
+## Cara Menjalankan
+
+```bash
+# Install dependencies
+flutter pub get
+
+# Jalankan di emulator/device
+flutter run
+
+# Build APK release
+flutter build apk --release
+```
+
+## Teknologi
+
+- **Framework**: Flutter
+- **State Management**: setState (built-in)
+- **Design System**: Material Design 3
+
+## Arsitektur
+
+Project menggunakan pendekatan separation of concerns:
+
+| Layer | Deskripsi |
+|-------|-----------|
+| `constants/` | Warna, tema, dan nilai konstan lainnya |
+| `screens/` | Halaman-halaman utama aplikasi |
+| `widgets/` | Komponen UI yang reusable |
