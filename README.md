@@ -102,7 +102,6 @@ Gunakan kredensial berikut untuk login di aplikasi:
 
 | Nama | Email | Password |
 |------|-------|----------|
-| Akhmad Wildan | wildan@solefresh.com | wildan123 |
 | Budi Santoso | budi@solefresh.com | budi1234 |
 | Citra Dewi | citra@solefresh.com | citra123 |
 
@@ -129,6 +128,19 @@ Gunakan kredensial berikut untuk login di aplikasi:
   }
 ]
 ```
+
+
+### Dokumentasi
+<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 11 52 07" src="https://github.com/user-attachments/assets/56a62dba-00ee-4a26-9a5d-c6e301f2e0fd" />
+<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 11 52 07 (2)" src="https://github.com/user-attachments/assets/bf906d96-c419-4891-bdac-92f32eea0e29" />
+<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 11 52 07 (1)" src="https://github.com/user-attachments/assets/f41fb0e6-1834-4a3e-9ec4-d9c536bbd763" />
+<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 11 52 06" src="https://github.com/user-attachments/assets/a17c550b-1a3a-49fd-9c60-6890a95820ac" />
+<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 11 52 06 (4)" src="https://github.com/user-attachments/assets/47d9e610-92c5-425e-951a-2174d61d1bc1" />
+<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 11 52 06 (3)" src="https://github.com/user-attachments/assets/1d413317-8798-4c5f-8566-8441ae365dd9" />
+<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 11 52 06 (2)" src="https://github.com/user-attachments/assets/14030d3f-f2a0-46b4-9182-bd4ff5973dd2" />
+<img width="738" height="1600" alt="WhatsApp Image 2026-07-11 at 11 52 06 (1)" src="https://github.com/user-attachments/assets/34d8fd57-fbc2-4ba0-899a-a6a8ddab66c4" />
+
+
 
 > **Catatan:** Data user di atas adalah mock data untuk keperluan development.
 > Pada production, autentikasi harus menggunakan API backend yang aman dan password harus di-hash.
